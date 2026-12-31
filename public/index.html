@@ -31,6 +31,14 @@ dialog{width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:0s!important}.float-lantern{display:none}}
 /* Hosted sharing and recipient mode */
 .share-fields{display:flex;flex-direction:column;gap:10px;padding:15px 12px;border:1px solid #ffe0a64a;background:#110b24a0;border-radius:13px}.share-fields[hidden]{display:none}.share-fields .actions{margin:2px 0;justify-content:flex-start}.share-fields input{font-size:12px}.consent{display:flex;gap:9px;align-items:flex-start;color:#e6d2e8;font-size:12px;line-height:1.5}.consent input{accent-color:#eab884;margin-top:3px;width:16px;height:16px;flex-shrink:0}.share-ok{color:#ffe5ab;font:19px Georgia,serif}.fullcover{position:fixed;inset:0;z-index:12;display:grid;place-items:center;padding:24px;background:#140c2c;overflow:auto}.fullcover[hidden]{display:none}.fullcover-inner{max-width:440px;text-align:center;padding:22px}.fullcover-inner .display{font-size:36px}.fullcover-inner .sub{margin:16px 0 25px}.spin{display:inline-block;width:36px;height:36px;border-radius:50%;border:2px solid #ffc38d32;border-top-color:#ffd59f;animation:spin 1s linear infinite;margin-bottom:24px}@keyframes spin{to{transform:rotate(360deg)}}body.recipient #addPhotos,body.recipient #photoHint,body.recipient #editBtn,body.recipient #finalShare{display:none}#makeOwn[hidden]{display:none}
+
+/* Keep navigation above the host's fixed bottom-right badge.
+   The host badge stays visible and usable. */
+@media (max-width: 1000px) {
+  footer {
+    padding-bottom: max(80px, calc(68px + env(safe-area-inset-bottom, 0px))) !important;
+  }
+}
 </style>
 </head>
 <body>
