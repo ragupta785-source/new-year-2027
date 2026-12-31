@@ -1,0 +1,1 @@
+{"name":"midnight-wishes-2027","private":true,"version":"2.0.0","type":"module","engines":{"node":">=20"},"scripts":{"test":"node --test tests/*.test.mjs"},"dependencies":{"@netlify/blobs":"11.1.15"}}
